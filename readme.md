@@ -1,4 +1,5 @@
 <!-- Important Points from this project -->
+
 1. slice(): String ka ek method
 
 => string.slice(start, end)
